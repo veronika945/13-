@@ -384,3 +384,61 @@ body {
   box-shadow: 0 1px 15px rgba(1, 1, 1, 0.2);
 
 }
+
+body {
+    display: block;
+    padding: 30px 15px;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 0;
+}
+
+.container .box {
+    width: 320px;
+    height: 400px;
+    flex: 0 0 320px;
+    margin: 30px;
+}
+
+.container .box .content {
+    min-width: 220px;
+    padding: 25px 30px;
+    transition: 0.5s;
+}
+
+.container .box .content h2 {
+    font-size: 32px !important;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.container .box .content p {
+    font-size: 17px !important;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.container .box .content a {
+    font-size: 16px !important;
+    padding: 12px 18px;
+}
+
+.container .box:hover .content {
+    left: -25px;
+    padding: 40px 30px;
+}
+
+@media (max-width: 750px) {
+    .container .box {
+        margin: 25px 10px;
+    }
+}
